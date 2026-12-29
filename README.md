@@ -1,59 +1,53 @@
-# ⍩⃝🕹PacWoman
+<div align="center">
 
- <p align="middle"> •Completo• </p>
-<div style="display: inline_block"><br>
-  <img align="right" alt="zallih" width="150" src="https://media.discordapp.net/attachments/783761333358166056/872618413040730133/WhatsApp_Image_2021-08-04_at_19.42.37.jpeg?width=370&height=370">
-  <img align="center" alt="zallih-JAVA" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  Linguagem utilizada: <a href="https://www.java.com/">JAVA</a><br><br>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:DA70D6&height=170&section=header&text=PacWoman%20%F0%9F%95%B9%EF%B8%8F&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="PacWoman 🕹️" />
+
+### Minha versão de Ms. Pac-Man.
+
+<img src="https://img.shields.io/badge/Java-8A2BE2?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+
+<a href="https://github.com/ZallyS2/PacWoman/raw/main/PacWoman.jar"><img src="https://img.shields.io/badge/BAIXAR%20O%20JOGO-8A2BE2?style=for-the-badge" height="42" alt="Baixar o jogo" /></a>
+
 </div>
 
-<div>
-  <h2>PacMan</h2>
-Pac-Man é um personagem de vídeo game extremamente popular dos anos 1980. Ele foi apresentado ao mundo em arcade, no dia 22 de maio de 1980, no Japão. O jogo chegou aos Estados Unidos cinco meses depois e rapidamente alcançou a marca de 100 mil cópias vendidas.
+## 📖 Sobre o projeto
 
-Além da versão de arcade, Pac-Man também foi adaptado para o Atari 2600. Ao longo dos anos, o jogo ganhou dezenas de versões atualizadas para os consoles mais modernos. No Brasil, o personagem ficou conhecido por Come-Come e também foi um sucesso.
+Um **Ms. Pac-Man** feito com a minha própria engine: coma as pastilhas do labirinto e escape dos fantasmas, que usam o algoritmo **A\*** para perseguir você.
 
-Sobretudo, a ideia do jogo era controlar um personagem amarelo comendo pastilhas dentro de um labirinto. Ao mesmo tempo, o jogador deve escapar de quatro fantasmas que tentam derrotá-lo.
-</div>
+✅ Projeto completo.
 
-<div>
-  <h2>Ms. Pac-Man</h2>
-  Ms. Pac-Man, ou no meu caso PacWoman
-  
-Pac-Man - Quando criou o jogo, Toru Iwatani queria atrair o público feminino para o formato menos agressivo e violento. Apesar disso, os fliperamas ainda eram um espaço majoritariamente masculino. Dessa maneira, o desenvolvedor precisou criar uma nova alternativa.
+## 🎮 Controles
 
-No entanto, a solução acabou surgindo de uma maneira inesperada. O sucesso de Pac-Man inspirou a criação do jogo Crazy Otto. Com jogabilidade praticamente idêntica e uma versão feminina do personagem principal, o jogo não tinha nenhuma ligação com a Namco.
+| Tecla | Ação |
+| :--- | :--- |
+| `W` / `S` ou setas | Mover para cima e para baixo |
+| `A` / `D` ou setas | Mover para a esquerda e a direita |
 
-Dessa maneira, a Midway, dona dos direitos de Pac-Man nos EUA, acabou comprando Crazy Otto e lançando sob o nome Ms. Pac-Man. O jogo trazia inovações como novos labirintos e mais velocidade.
-  
-  
-  
-  Veja mais em: <a href="https://segredosdomundo.r7.com/pac-man-historia/">Pac-Man – Origem, história e sucesso do fenômeno cultural</a> ᶜʳᵉᵈᶦᵗᵒˢ
-</div>
+## ⚙️ Como jogar
 
-  <p align="middle">
-  <img width="200" alt="QuebraDeLinha" src="https://media.discordapp.net/attachments/783761333358166056/875852044928425984/divider-2461548_640.png">
-  </p>
+1. Baixe [PacWoman.jar](https://github.com/ZallyS2/PacWoman/raw/main/PacWoman.jar).
+2. Com o Java instalado, abra o arquivo ou rode `java -jar PacWoman.jar`.
 
-<div>
-  <h2>Sobre o jogo</h2>
-  
-  Criando PacWoman com minha própria engine!
-   <br><br>
-  Para jogar baixe o aquivivo e execute - <a href="https://github.com/zallih/PacWoman/blob/main/PacWoman.jar?raw=true">Clique aqui </a>
-  <br>
-  OBS - Pode aparecer que irá danificar seu aprelho, porem é completamente seguro! Caso queira conferir o código fonte <a href="https://github.com/zallih/PacWoman/tree/main/PacWoman"> Clique aqui </a>
-  
-  <h3>Controles:</h3>
-  
-  W - Cima
-  
-  S - Baixo 
-  
-  A - Esquerda
-  
-  D - Direita
-</div>
+O sistema pode avisar que o arquivo é desconhecido. Se quiser conferir antes, o código-fonte está em [`PacWoman`](PacWoman).
 
-  <img align="right" alt="zallih" width="120" src="https://cdn.discordapp.com/attachments/882354770709479427/885547375156944906/my-octocat-1631200526625.png">
- <p align="middle">  Esse jogo possui o algoritimo *A</p>
+## 🔎 Saiba mais
+
+[Pac-Man: origem, história e sucesso do fenômeno cultural (Segredos do Mundo)](https://segredosdomundo.r7.com/pac-man-historia/)
+
+## 💜 Projeto feito por Zally
+
+<img align="right" alt="Zally" width="150" src="https://github.com/ZallyS2/Images/blob/main/zally.png?raw=true">
+  <a href="https://www.instagram.com/zappiello.o/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+    <a href="mailto:lailazappiello90@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Gmail" /></a>
+    <a href="https://wa.me/5511981642627"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+    <a href="https://www.linkedin.com/in/laila-zappiello/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br><br><br><br>
+<br><br><br><br>
+
+<p align="center">
+  🌌 <strong>"May the Force be with you."</strong> – Star Wars
+</p>
+<p align="center">
+<img src="https://github.com/ZallyS2/Images/blob/main/Jedi%20grogu%F0%9F%92%9A.jpeg?raw=true" width="250px" alt="Grogu" />
+</p>
